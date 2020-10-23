@@ -1,2 +1,2 @@
-*[Home](Home)
-*[Getting Started](Getting Started)
+Home
+Getting Started
